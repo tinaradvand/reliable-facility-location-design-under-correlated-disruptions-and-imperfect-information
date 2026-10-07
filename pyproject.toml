@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reliable-facility-location-design-under-correlated-disruptions-and-imperfect-information"
+version = "1.0.0"
+description = "Reliable facility location under mixed correlated disruptions and imperfect information"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "gurobipy>=12.0,<13",
+    "networkx>=3.2,<4",
+    "numpy>=1.26,<3",
+]
+
+[tool.setuptools]
+packages = ["facility_location"]
