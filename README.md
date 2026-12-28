@@ -23,6 +23,14 @@ with an unserved-demand penalty.
 - `studies.py`: matched dependence levels and fixed-policy evaluation for the
   cost of ignoring correlations.
 
+## Benchmark data
+
+The 19 main benchmark instances reported in Table 2 are available as numerical
+JSON inputs in [instances/table2/](instances/table2/). See the
+[data documentation](instances/README.md) for units, field definitions, and
+loading instructions, and the [instance index](instances/index.csv) for seeds,
+station counts, and checksums.
+
 ## Installation
 
 Python 3.10 or later and a working Gurobi license are required.
